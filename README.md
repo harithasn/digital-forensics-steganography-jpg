@@ -1,6 +1,6 @@
 # Digital Forensics and Steganography: Recovering Hidden Data from a JPG Image
 
-Course-end cybersecurity project by **Haritha S Nair** (`harithasarachandran@gmail.com`), demonstrating how hidden text is embedded into a JPG image using **SilentEye**, permanently deleted from a 2-disk VirtualBox lab setup, acquired with **AccessData FTK Imager**, recovered with **Autopsy**, and decoded back to plaintext.
+Course-end cybersecurity project by **Haritha S Nair** (`nairharithagit@gmail.com`), demonstrating how hidden text is embedded into a JPG image using **SilentEye**, permanently deleted from a 2-disk VirtualBox lab setup, acquired with **AccessData FTK Imager**, recovered with **Autopsy**, and decoded back to plaintext.
 
 ## Lab Environment & Case Details
 
