@@ -1,0 +1,16 @@
+# Forensic disk images & large binaries
+*.vhd
+*.vhdx
+*.vdi
+*.001
+*.002
+*.E01
+*.raw
+*.dd
+*.msi
+*.exe
+
+# Autopsy case artifacts
+*.aut
+*.db
+*.log

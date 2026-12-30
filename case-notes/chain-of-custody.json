@@ -1,0 +1,16 @@
+{
+  "case_number": "Case02",
+  "evidence_number": "Evi-02",
+  "autopsy_case": "case 01",
+  "examiner": "Examinar01",
+  "description": "Steganography Files Recovery",
+  "source_drive": "\\\\.\\PHYSICALDRIVE1 (Data F:, 2.00 GB)",
+  "destination_image": "G:\\StegFilesRecovery\\StegContents.001",
+  "recovered_file": "G:\\Recovered data\\01.jpg",
+  "tools": [
+    "Oracle VM VirtualBox",
+    "SilentEye",
+    "AccessData FTK Imager 4.7.1.2",
+    "Autopsy 4.22.1"
+  ]
+}
